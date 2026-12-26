@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowDown, ArrowRight, ArrowUpRight, Menu, X, Layers3, Sparkles, MoveUpRight } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Menu, X, Layers3, Sparkles, MoveUpRight } from 'lucide-react'
 import { projects, socialLinks } from './content'
 
 const navItems = ['Home', 'Projects', 'About', 'Social']
